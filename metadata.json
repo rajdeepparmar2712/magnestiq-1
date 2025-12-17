@@ -1,0 +1,7 @@
+{
+  "name": " Magnestiq customer ",
+  "description": "Discover the best city offers, manage your profile, and connect with shops instantly.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
